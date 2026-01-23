@@ -26,8 +26,8 @@ export default function SignIn() {
     }
 
     return (
-        <div style={{ paddingTop: 'var(--header-height)', minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#F1F5F9' }}>
-            <div className="card" style={{ width: '100%', maxWidth: '400px' }}>
+        <div style={{ paddingTop: 'var(--header-height)', minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#F1F5F9', paddingLeft: '1rem', paddingRight: '1rem' }}>
+            <div className="card" style={{ width: '100%', maxWidth: '420px', padding: '2rem' }}>
                 <h2 style={{ textAlign: 'center', color: 'var(--color-primary)', marginBottom: '1.5rem' }}>Sign In</h2>
                 {error && <div style={{ background: '#FEE2E2', color: '#B91C1C', padding: '0.75rem', borderRadius: '8px', marginBottom: '1rem', fontSize: '0.9rem' }}>{error}</div>}
 

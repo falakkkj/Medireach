@@ -267,8 +267,8 @@ export default function Profile() {
                 )}
 
                 {activeTab === 'overview' && (
-                    <div className="card" style={{ flex: 1, display: 'flex', alignItems: 'center', gap: '1.5rem', borderRadius: 'var(--radius-lg)' }}>
-                        <div style={{ width: '70px', height: '70px', borderRadius: '50%', background: 'linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white' }}>
+                    <div className="card profile-header" style={{ flex: 1, display: 'flex', alignItems: 'center', gap: '1.5rem', borderRadius: 'var(--radius-lg)' }}>
+                        <div style={{ width: '70px', height: '70px', borderRadius: '50%', background: 'linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', flexShrink: 0 }}>
                             <span style={{ fontSize: '2rem', fontWeight: 'bold' }}>{userData.name.charAt(0)}</span>
                         </div>
                         <div style={{ flex: 1 }}>
@@ -280,6 +280,22 @@ export default function Profile() {
                         <button onClick={handleLogout} className="btn" style={{ color: '#EF4444', background: '#FEF2F2', padding: '0.5rem 1rem', fontSize: '0.9rem' }}>
                             <LogOut size={16} /> Logout
                         </button>
+
+                        <style>{`
+                            @media (max-width: 640px) {
+                                .profile-header {
+                                    flex-direction: column;
+                                    text-align: center;
+                                    gap: 1rem !important;
+                                }
+                                .profile-header h1 {
+                                    font-size: 1.5rem !important;
+                                }
+                                .profile-header span {
+                                    justify-content: center;
+                                }
+                            }
+                        `}</style>
                     </div>
                 )}
             </div>
