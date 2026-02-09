@@ -4,6 +4,9 @@ MediReach is a modern healthcare web application that helps users find nearby
 hospitals, clinics, pharmacies, order medicines online, and access emergency
 medical support quickly.
 
+**Note:** This is a collaborative team project developed with Falak.  
+Team repository:https://github.com/Neeti-codes/MediReach-Healthcare_within_reach.git
+
 ## 🚀 Features
 - User authentication (Firebase Auth)
 - Find nearby healthcare facilities based on location
