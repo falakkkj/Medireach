@@ -19,14 +19,7 @@ export default function Landing() {
                 position: 'relative',
                 overflow: 'hidden'
             }}>
-                <div className="container" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '4rem', alignItems: 'center' }}>
-                    {/* Responsive grid override inline or css */}
-                    <style>{`
-            @media (max-width: 900px) {
-               .hero-grid { grid-template-columns: 1fr !important; text-align: center; }
-               .hero-btns { justify-content: center; }
-            }
-          `}</style>
+                <div className="container hero-grid">
 
                     <div className="hero-content">
                         <div style={{
@@ -108,7 +101,7 @@ export default function Landing() {
                         <p style={{ fontSize: '1.2rem', color: 'var(--color-text-light)' }}>{t('features.subtitle')}</p>
                     </div>
 
-                    <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
+                    <div className="features-grid">
                         <FeatureCard
                             icon={<Search size={32} color="var(--color-primary)" />}
                             title={t('features.care.title')}
@@ -157,7 +150,7 @@ export default function Landing() {
 
             {/* Why Choose Us */}
             <section style={{ padding: '6rem 0' }}>
-                <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '4rem', alignItems: 'center' }}>
+                <div className="container why-grid">
                     <div>
                         <h2 style={{ fontSize: '2.5rem', marginBottom: '2rem' }}>{t('why.title')}</h2>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
@@ -166,19 +159,21 @@ export default function Landing() {
                             <Benefit title={t('why.3.title')} desc={t('why.3.desc')} />
                         </div>
                     </div>
-                    <div style={{
+                    <div className="stats-card" style={{
                         background: 'var(--color-primary)',
                         borderRadius: '24px',
                         padding: '3rem',
                         color: 'white',
                         textAlign: 'center'
                     }}>
-                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>10k+</h3>
-                        <p style={{ opacity: 0.9, marginBottom: '2rem' }}>{t('why.stat.users')}</p>
-                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>500+</h3>
-                        <p style={{ opacity: 0.9, marginBottom: '2rem' }}>{t('why.stat.hospitals')}</p>
-                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>15m</h3>
-                        <p style={{ opacity: 0.9 }}>{t('why.stat.time')}</p>
+                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>MVP</h3>
+                        <p style={{ opacity: 0.9, marginBottom: '2rem' }}>Early Release</p>
+                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>Beta</h3>
+                        <p style={{ opacity: 0.9, marginBottom: '2rem' }}>Testing Phase</p>
+                        <h3 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>100%</h3>
+                        <p style={{ opacity: 0.9 }}>Free to Use</p>
+
+
                     </div>
                 </div>
             </section>
@@ -201,7 +196,7 @@ export default function Landing() {
 
             {/* Footer */}
             <footer style={{ background: '#0F172A', color: '#94A3B8', padding: '4rem 0' }}>
-                <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '3rem' }}>
+                <div className="container footer-grid">
                     <div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'white', fontSize: '1.5rem', fontWeight: '700', marginBottom: '1rem' }}>
                             <img src={logo} alt="MediReach" style={{ height: '50px', background: 'white', borderRadius: '4px' }} />

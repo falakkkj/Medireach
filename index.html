@@ -1,13 +1,51 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>medireach</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediReach</title>
+</head>
+
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+
+  <!-- Botpress Chatbot v3.5 -->
+  <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js"></script>
+  <script>
+    window.botpress.init({
+      "botId": "9936f234-d827-4338-9017-f5fd854b62c5",
+      "configuration": {
+        "version": "v2",
+        "botName": "MediReach Assistant",
+        "botAvatar": "https://medireach-mvp.web.app/chatbot.png",
+        "botDescription": "Emergency & Health Assistant",
+        "website": {},
+        "email": {},
+        "phone": {},
+        "termsOfService": {},
+        "privacyPolicy": {},
+        "color": "#0D9488",
+        "variant": "solid",
+        "headerVariant": "glass",
+        "themeMode": "light",
+        "fontFamily": "outfit",
+        "radius": 2,
+        "stylesheet": "https://medireach-mvp.web.app/chatbot.css?v=3",
+        "feedbackEnabled": false,
+        "footer": "MediReach AI",
+        "soundEnabled": false,
+        "proactiveMessageEnabled": true,
+        "proactiveBubbleMessage": "Hi! Need medical help?",
+        "proactiveBubbleTriggerType": "afterDelay",
+        "proactiveBubbleDelayTime": 5
+      },
+      "clientId": "fa92d973-fb11-4318-8fd1-cd89b79d45bd"
+    });
+  </script>
+</body>
+
 </html>

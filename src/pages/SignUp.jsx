@@ -22,9 +22,13 @@ export default function SignUp() {
             setError('');
             setLoading(true);
             await signup(email, password);
-            navigate('/dashboard');
+            navigate('/profile');
         } catch (err) {
-            setError('Failed to create an account. ' + err.message);
+            if (err.code === 'auth/email-already-in-use') {
+                setError('This email is already registered. Please login instead.');
+            } else {
+                setError('Failed to create an account. ' + err.message);
+            }
         }
         setLoading(false);
     }
